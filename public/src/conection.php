@@ -3,7 +3,7 @@ function connect(){
     $host = "127.0.0.1";
     $db = "products_db";
     $user = "root";
-    $pass = "pass";
+    $pass = "OSar.15*";
     $port=3307;
 
     try{

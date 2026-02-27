@@ -31,9 +31,7 @@ async function getProducts() {
             <button class="delete-btn" data-id="${product.id}">
                 <i class=" fa-solid fa-trash fa-lg text-danger ml-2"></i>
             </button> 
-        </li>
-
-    `;
+        </li>`;
     });
 }
 
